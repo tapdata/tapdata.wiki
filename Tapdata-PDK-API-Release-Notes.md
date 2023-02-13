@@ -3,8 +3,8 @@
 2. Provided "calculateDatabaseReadPartitions" method from ConnectorBase to be used in PDK function `GetReadPartitionsFunction`. 
 3. PDK function `CountByPartitionFilterFunction`, to count by `TapAdvanceFilter` for partition, but this function is not a must have, if not implemented, `QueryFieldMinMaxValueFunction` will be used for partition, this case is used when database count is too slow. 
 4. PDK function `QueryFieldMinMaxValueFunction`, to query min/max value by `TapAdvanceFilter`, this is a must have function for partition. 
-5. TapContext added Log field for connector to print logs into web console. 
-6. TapFileStorage added openFileOutputStream and supportAppendData methods. 
+5. `TapContext` added `Log` field for connector to print logs into web console. 
+6. `TapFileStorage` added `openFileOutputStream` and `supportAppendData` methods. 
 
 ## v1.2.0
 1. Fundamental version.
