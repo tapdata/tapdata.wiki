@@ -1,4 +1,4 @@
-## v1.2.1
+## v1.2.1 (Tapdata v2.14)
 1. PDK function `GetReadPartitionsFunction`, to enable partition read during batch read. 
 2. Provided static "calculateDatabaseReadPartitions" method from DatabaseReadPartitionSplitter to be used in PDK function `GetReadPartitionsFunction` which provided default read partition algrithm. 
 3. PDK function `CountByPartitionFilterFunction`, to count by `TapAdvanceFilter` for partition, but this function is not a must have, if not implemented, `QueryFieldMinMaxValueFunction` will be used for partition, this case is used when database count is too slow. 
@@ -6,6 +6,6 @@
 5. `TapContext` added `Log` field for connector to print logs into web console. 
 6. `TapFileStorage` added `openFileOutputStream` and `supportAppendData` methods. 
 
-## v1.2.0
+## v1.2.0 (Tapdata v2.13 and below)
 1. Fundamental version.
 
