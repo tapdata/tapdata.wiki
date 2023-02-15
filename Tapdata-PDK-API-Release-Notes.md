@@ -1,3 +1,6 @@
+## v1.2.2 (Under development)
+1. PDK function `CheckTableNameFunction`, connector provide the capability to check whether the table name is legal or not. 
+
 ## v1.2.1 (Tapdata v2.14)
 1. PDK function `GetReadPartitionsFunction`, to enable partition read during batch read. 
 2. Provided static "calculateDatabaseReadPartitions" method from DatabaseReadPartitionSplitter to be used in PDK function `GetReadPartitionsFunction` which provided default read partition algrithm. 
