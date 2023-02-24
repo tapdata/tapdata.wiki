@@ -1,5 +1,7 @@
 ## v1.2.2 (Under development)
 1. PDK function `CheckTableNameFunction`, connector provide the capability to check whether the table name is legal or not. 
+2. PDK function `GetTableInfoFunction`, connector provide the basic table information, like numOfRows, storageSize. 
+3. PDK information in spec.json, added `authentication` for Alpha, Beta and GA, `tags` for the types of connector. 
 
 ## v1.2.1 (Tapdata v2.14)
 1. PDK function `GetReadPartitionsFunction`, to enable partition read during batch read. 
