@@ -1,4 +1,7 @@
-## v1.2.2 (Under development)
+## v1.2.3 (Under development)
+1. ExpressionMatchingMap support ambiguous data type expressions, will try to find the correct one by try-catch, if developer correct the order of expressions, will be better performance. For example Oracle's expressions are ambiguous, NUMBER(*,$scale), NUMBER($precision,$scale), NUMBER($precision)
+
+## v1.2.2 (Tapdata v2.15)
 1. PDK function `CheckTableNameFunction`, connector provide the capability to check whether the table name is legal or not. 
 2. PDK function `GetTableInfoFunction`, connector provide the basic table information, like numOfRows, storageSize. 
 3. PDK information in `spec.json`, added `authentication` for Alpha, Beta and GA, `tags` for the types of connector. 
