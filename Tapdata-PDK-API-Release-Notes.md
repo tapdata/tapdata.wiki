@@ -1,5 +1,6 @@
 ## v1.2.3 (Under development)
-1. ExpressionMatchingMap support ambiguous data type expressions, will try to find the correct one by try-catch, if developer correct the order of expressions, will be better performance. For example Oracle's expressions are ambiguous, NUMBER(*,$scale), NUMBER($precision,$scale), NUMBER($precision)
+1. `ExpressionMatchingMap` support ambiguous data type expressions, will try to find the correct one by try-catch, if developer correct the order of expressions, will be better performance. For example Oracle's expressions are ambiguous, NUMBER(*,$scale), NUMBER($precision,$scale), NUMBER($precision)
+2. `TapTable` added partitionIndex field to allow Connector to configure their own partition index, normally in this case, Connector need split data into pieces by their own. 
 
 ## v1.2.2 (Tapdata v2.15)
 1. PDK function `CheckTableNameFunction`, connector provide the capability to check whether the table name is legal or not. 
