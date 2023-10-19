@@ -1,3 +1,0 @@
-## Review checklist
-
-## Review plan
