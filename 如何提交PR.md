@@ -1,4 +1,4 @@
-本仓库管理：Sam(ply0011), Jackin()
+本仓库管理：Sam(ply0011), Jackin(), Berry(xbsura)
 
 ## PR审核机制（仓库管理）
 
