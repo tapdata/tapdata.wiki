@@ -24,5 +24,5 @@
 ## Review检查列表
 1. 异常处理规范(参考[规范说明](https://tapdata.feishu.cn/wiki/wikcnyENplpcmemPktDIJWumwle))
 2. 异常码(参考[异常码使用说明](https://tapdata.feishu.cn/wiki/wikcnSbxg8zGnpPAr69D8lFPvgg))
-3. 新代码测试用例覆盖超过80%
+3. 新代码单元测试覆盖超过80%
 4. 新代码重复率小于3%
