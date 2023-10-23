@@ -22,3 +22,7 @@
 4. 按照上述审核机制说明，可以自行安排时间，检查PR是否有review comment，并及时处理
 
 ## Review检查列表
+1. 异常处理规范(参考[规范说明](https://tapdata.feishu.cn/wiki/wikcnyENplpcmemPktDIJWumwle))
+2. 异常码(参考[异常码使用说明](https://tapdata.feishu.cn/wiki/wikcnSbxg8zGnpPAr69D8lFPvgg))
+3. 新代码测试用例覆盖超过80%
+4. 新代码重复率小于3%
